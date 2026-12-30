@@ -4,6 +4,8 @@ Game kinh dị sinh tồn góc nhìn thứ nhất cho Windows. Miễn phí, chơ
 
 **[Tải bản mới nhất](../../releases/latest)** · [Chơi thử 2 đêm đầu trên web](https://ca-dem-sao-mai-086.bravelime32768.chatgpt.site)
 
+![Menu](anh/menu.png)
+
 ![Phòng bảo vệ](anh/phong-bao-ve.png)
 
 Năm 1986, muốn ăn tối ở Sao Mai, người ta phải đặt bàn trước cả tháng. Nhưng sau mười giờ đêm, có những vị khách bước vào mà không bao giờ bước ra. Ba năm sau, nhà hàng đóng cửa.
@@ -22,7 +24,7 @@ Năm 1986, muốn ăn tối ở Sao Mai, người ta phải đặt bàn trước
 
 ## Cách chơi
 
-1. Tải file `CaDem-SaoMai-v5.0-Win64.zip` và giải nén toàn bộ.
+1. Tải file `CaDem-SaoMai-v5.1-Win64.zip` và giải nén toàn bộ.
 2. Mở `SaoMai.exe`. Không cần cài đặt. Luôn để thư mục `data` bên cạnh file này.
 
 Windows có thể hiện "Windows protected your PC" vì game chưa có chữ ký số. Nếu bạn tải từ đúng trang này, bấm **More info** rồi **Run anyway**.
