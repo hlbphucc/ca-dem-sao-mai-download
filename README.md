@@ -1,6 +1,6 @@
 # Ca Đêm – Sao Mai
 
-Game kinh dị sinh tồn góc nhìn thứ nhất cho Windows. Miễn phí, chơi ngoại tuyến.
+Game kinh dị sinh tồn góc nhìn thứ nhất cho Windows. Miễn phí, chơi được ngoại tuyến. Có thể đăng nhập Google để lưu tiến trình trên đám mây.
 
 **[Tải bản mới nhất](../../releases/latest)** · [Chơi thử 2 đêm đầu trên web](https://ca-dem-sao-mai-086.bravelime32768.chatgpt.site)
 
@@ -24,7 +24,7 @@ Năm 1986, muốn ăn tối ở Sao Mai, người ta phải đặt bàn trước
 
 ## Cách chơi
 
-1. Tải file `CaDem-SaoMai-v5.3-Win64.zip` và giải nén toàn bộ.
+1. Tải file `CaDem-SaoMai-v5.4-Win64.zip` và giải nén toàn bộ.
 2. Mở `SaoMai.exe`. Không cần cài đặt. Luôn để thư mục `data` bên cạnh file này.
 
 Windows có thể hiện "Windows protected your PC" vì game chưa có chữ ký số. Nếu bạn tải từ đúng trang này, bấm **More info** rồi **Run anyway**.
