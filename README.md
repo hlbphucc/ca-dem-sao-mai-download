@@ -24,7 +24,7 @@ Năm 1986, muốn ăn tối ở Sao Mai, người ta phải đặt bàn trước
 
 ## Cách chơi
 
-1. Tải file `CaDem-SaoMai-v5.2-Win64.zip` và giải nén toàn bộ.
+1. Tải file `CaDem-SaoMai-v5.3-Win64.zip` và giải nén toàn bộ.
 2. Mở `SaoMai.exe`. Không cần cài đặt. Luôn để thư mục `data` bên cạnh file này.
 
 Windows có thể hiện "Windows protected your PC" vì game chưa có chữ ký số. Nếu bạn tải từ đúng trang này, bấm **More info** rồi **Run anyway**.
